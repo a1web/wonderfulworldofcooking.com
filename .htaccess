@@ -1,0 +1,23 @@
+Options +FollowSymLinks 
+RewriteEngine on 
+
+#TODO: AddOutputFilterByType DEFLATE text/html text/plain text/xml
+
+#Redirect non-www to www
+RewriteCond %{HTTP_HOST} ^wonderfulworldofcooking.com [NC] 
+RewriteRule ^(.*)$ http://www.wonderfulworldofcooking.com/$1 [L,R=301] 
+
+RewriteRule ^map(/)?$ /map.php
+
+#Errors
+ErrorDocument 404 /404.php
+ErrorDocument 400 /error.php
+ErrorDocument 401 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 405 /error.php
+ErrorDocument 406 /error.php
+ErrorDocument 409 /error.php
+ErrorDocument 413 /error.php
+ErrorDocument 414 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 501 /error.php

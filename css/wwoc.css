@@ -1,0 +1,43 @@
+* {margin:0; padding:0; }
+body { background:#fff;	  font-family:Arial,sans-serif;	font-size:11px;	color:#000;}
+a {	text-decoration: none;	color:black;}
+a:link {	text-decoration: none;}
+a:visited {	text-decoration: none;}
+table {  border:0 none; }
+
+.home {width: 560px;}
+.home img { border:none 0 white; }
+
+.footer { margin-top:24px;    padding-right:36px;    text-align:right;	font-family:Arial,sans-serif;	font-size:11px;	color:#c0c0c0;	width:741px;}
+.footer a{color:#c0c0c0; text-decoration: underline;}
+.footer a:visited {color:#c0c0c0;	text-decoration: underline;}
+    
+/* plack */
+.plack {width: 760px;}
+.plackcontent {    text-align: left;	margin: 0;    padding: 8px;    font-family:Arial,sans-serif;	font-size:11px;	color:white;	}
+.plackcontent img { border: none 0 white; }
+.plackcontent a{color:White;text-decoration: underline;}
+.plackcontent a:visited {color:White; text-decoration: underline;}
+
+.more{    left: 80%;    position: relative;}
+/* end plack */
+                 
+/* navigation bar */
+.navbar{height:100px;width:760px;padding-top:65px;}
+.navbar img{border:solid 0;float:left;}
+.navbar p{float:right;vertical-align:bottom; padding-top:7px;padding-right:30px;}
+                
+.logo {float: left;width:150px;padding-left:15px;height:35px;}
+.logo img{vertical-align:bottom;}
+.breadcrumbs {text-align: right;float: right; width: 760px;padding-right:20px;}
+.breadcrumbs ul{list-style-type: none;padding: 0; margin: 0;}
+.breadcrumbs li{    display: inline;}
+.links {height:35px;}
+.links ul{vertical-align:bottom;float: right;list-style-type: none;padding: 0;    margin: 0;}
+.links li{display: inline;}
+/* end navigation bar */
+
+.clearboth { clear: both; }
+
+#contactform table { width:93%; margin:0 auto; }
+#contactform  td { height:1.5em; }

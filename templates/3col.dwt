@@ -1,0 +1,42 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Wonderful World of Cooking | </title>
+<!-- TemplateEndEditable --><link href="/assets/styles/wwoc.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" --><!-- TemplateEndEditable -->
+</head>
+
+<body>
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>&nbsp;</td>
+    <td width="687">
+		<table width="687" border="0" align="center" cellpadding="0" cellspacing="0" class="main">
+		  <tr>
+			<td class="header" colspan="3"><div class="headerlinks"><a href="/">home</a> : <a href="/sitemap.html">sitemap</a> : <a href="/assets/pdf/wwoc-2012-menu.pdf">menu</a></div></td>
+		  </tr>
+		  <!-- TemplateBeginEditable name="Main Content" -->
+		  <tr>
+            <td width="226" class="main_nav"><!-- #BeginLibraryItem "/Library/nav.lbi" --><div class="nav_top"><a href="/about/"><img src="/assets/images/nav_aboutus.gif" alt="" /></a></div>
+                <div class="nav_middle"><a href="/desserts/"><img src="/assets/images/nav_dessert.gif" alt="" width="164" height="14" border="0" /></a></div>
+                <div class="nav_middle"><a href="/food/"><img src="/assets/images/nav_food.gif" alt="" /></a></div>
+                <div class="nav_last"><a href="/ourkitchen/"><img src="/assets/images/nav_ourkitchen.gif" alt="" width="164" height="14" /></a></div>
+                <div class="nav_bottom"><a href="/contact/"><img src="/assets/images/nav_contact.gif" alt="" /></a></div><!-- #EndLibraryItem --></td>
+            <td width="253">&nbsp;</td>
+			<td width="209">&nbsp;</td>
+          </tr>
+		  <!-- TemplateEndEditable -->
+		  <tr>
+		  	<td colspan="2"><div class="footer">&copy;2005 WonderfulWorldofCooking.com </div>
+			</td>
+		  </tr>
+		</table>
+	</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+<?php include "google-analytics.php"; ?>
+</body></html>
